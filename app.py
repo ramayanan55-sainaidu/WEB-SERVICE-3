@@ -5,8 +5,7 @@ app = Flask(__name__)
 
 @app.route('/')
 def home():
-    return "Welcome to 2027
-    happy new year"
+    return "Happy new year"
 
 
 if __name__ == '__main__':
